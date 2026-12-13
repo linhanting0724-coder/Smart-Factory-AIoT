@@ -2,6 +2,26 @@
 
 **AIoT-Driven Smart Factory Predictive Maintenance and LLM-Based Decision Support System**
 
+## 課程與專題基本資料
+
+| 項目 | 內容 |
+|---|---|
+| 課程名稱 | AIoT產品發展與實作 |
+| 學號 | 113401522 |
+| 姓名 | 林翰霆 |
+| 指導老師 | 劉書銘、陳炫碩 |
+| 專題類型 | 個人 AI 應用專案 |
+| 開發年度 | 2026 |
+
+## 專題線上展示
+
+- [智慧工廠系統 Live Demo](https://smart-factory-aiot-demo.streamlit.app)
+
+線上版本提供智慧工廠設備監控、歷史資料分析及
+AI 模型績效展示。完整的 AI 維護助手需搭配本地
+Ollama 服務，並於課堂報告時進行實機展示。
+
+
 ![Python](https://img.shields.io/badge/Python-3.12-3776AB) ![SQLite](https://img.shields.io/badge/Database-SQLite-003B57) ![ML](https://img.shields.io/badge/ML-Random%20Forest-orange) ![Streamlit](https://img.shields.io/badge/Dashboard-Streamlit-FF4B4B) ![Ollama](https://img.shields.io/badge/LLM-Ollama-333333)
 
 ## 1. 專題簡介 Project Overview
@@ -166,3 +186,21 @@ GitHub 儲存庫提供原始程式碼與模型；GitHub 本身不會執行 Strea
 ## 12. 專題成果 Conclusion
 
 本專題展示從虛擬感測器、SQL 資料管理、機器學習，到互動式網頁與本地生成式 AI 的完整整合流程，探索 AIoT 在智慧製造、設備健康管理及預測性維護中的應用潛力。
+
+## 13. 與課程內容的關聯 Course Relevance
+
+本專題以「AIoT產品發展與實作」為核心，將人工智慧、物聯網、資料庫管理、機器學習及大型語言模型整合為具有實際應用情境的智慧工廠系統。
+
+| 技術領域 | 本專題實作內容 |
+|---|---|
+| AIoT 物聯網應用 | 建立虛擬工業感測器，模擬設備運作與退化過程 |
+| 資料庫管理 | 使用 SQLite 與 SQL 儲存、查詢及分析感測資料 |
+| 機器學習 | 使用 Random Forest 進行設備健康狀態分類與異常風險分析 |
+| 生成式人工智慧 | 結合 Ollama 本地大型語言模型，提供中文維護建議 |
+| 產品介面開發 | 使用 Streamlit 與 Plotly 建立互動式監控平台 |
+| 系統整合 | 整合感測、資料儲存、模型推論及決策輔助功能 |
+| 產品部署 | 透過 GitHub 進行版本管理，並使用 Streamlit Community Cloud 部署展示系統 |
+
+本專題從問題發現、產品構想、系統架構設計、資料模擬、模型訓練，到介面開發與部署，實際經歷 AIoT 產品的完整原型開發流程。
+
+透過本次實作，除了理解人工智慧與物聯網的技術原理，也進一步探索如何將不同技術整合為能夠解決產業問題的應用產品，展現 AIoT 在智慧製造、預測性維護及決策輔助領域的應用價值。
