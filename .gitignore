@@ -1,0 +1,26 @@
+# Python environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Backup files
+*_backup.py
+*_backup.db
+*.bak
+
+# Sensitive information
+.env
+.env.*
+.streamlit/secrets.toml
+
+# SQLite temporary files
+*.db-wal
+*.db-shm
+*.db-journal
+
+# System files
+.DS_Store
+Thumbs.db
